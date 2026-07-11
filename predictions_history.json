@@ -1,0 +1,62 @@
+[
+    {
+        "timestamp": "2026-07-11 15:13:58",
+        "region": "Scenario 1: District 4 - Lower Basin",
+        "annual_rainfall": 3600.0,
+        "monsoon_rainfall": 2900.0,
+        "cloud_visibility": 1.5,
+        "wet_days": 85,
+        "previous_floods": 4,
+        "river_level": 8.5,
+        "drainage_efficiency": 2.5,
+        "probability": 97.0,
+        "risk_level": "Severe",
+        "risk_color": "#7F1D1D",
+        "prediction_label": "Flood"
+    },
+    {
+        "timestamp": "2026-07-11 15:13:52",
+        "region": "District 4 - Lower Basin",
+        "annual_rainfall": 2500.0,
+        "monsoon_rainfall": 1800.0,
+        "cloud_visibility": 3.5,
+        "wet_days": 65,
+        "previous_floods": 2,
+        "river_level": 4.8,
+        "drainage_efficiency": 4.5,
+        "probability": 14.52,
+        "risk_level": "Low",
+        "risk_color": "#10B981",
+        "prediction_label": "No Flood"
+    },
+    {
+        "timestamp": "2026-07-11 15:11:41",
+        "region": "Scenario 2: High-Risk Northern Delta",
+        "annual_rainfall": 4200.0,
+        "monsoon_rainfall": 3400.0,
+        "cloud_visibility": 2.0,
+        "wet_days": 92,
+        "previous_floods": 6,
+        "river_level": 9.2,
+        "drainage_efficiency": 3.5,
+        "probability": 99.76,
+        "risk_level": "Severe",
+        "risk_color": "#7F1D1D",
+        "prediction_label": "Flood"
+    },
+    {
+        "timestamp": "2026-07-11 15:11:41",
+        "region": "Scenario 1: District 4 - Lower Basin",
+        "annual_rainfall": 3600.0,
+        "monsoon_rainfall": 2900.0,
+        "cloud_visibility": 1.5,
+        "wet_days": 85,
+        "previous_floods": 4,
+        "river_level": 8.5,
+        "drainage_efficiency": 2.5,
+        "probability": 97.0,
+        "risk_level": "Severe",
+        "risk_color": "#7F1D1D",
+        "prediction_label": "Flood"
+    }
+]
