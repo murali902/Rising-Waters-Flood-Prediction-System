@@ -92,7 +92,9 @@ python app.py
 Open
 
 ```
-http://127.0.0.1:5000
+Since the application is running, you can manually interact with the dashboard:
+
+Open http://127.0.0.1:5000 in browser
 ```
 
 ---
