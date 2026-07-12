@@ -95,6 +95,7 @@ Open
 Since the application is running, you can manually interact with the dashboard:
 
 Open http://127.0.0.1:5000 in browser
+or http://localhost:5000/
 ```
 
 ---
